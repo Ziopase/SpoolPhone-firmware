@@ -1,6 +1,6 @@
 {
-  "stable": "v0.9.1",
-  "stable_sha256": "6f7c3f6a47084cc264e71573f57764091131d6d1af9e0b44766e723a40468a50",
-  "stable_size": 1894448,
+  "stable": "v0.9.2",
+  "stable_sha256": "6b76f22916ab32e3c28543530879c98c81fab931d856816c9aec87a5a95d02d4",
+  "stable_size": 1894576,
   "url": "https://github.com/Ziopase/SpoolPhone-firmware/releases/latest"
 }
